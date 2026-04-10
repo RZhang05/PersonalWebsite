@@ -1,0 +1,103 @@
+.root {
+    box-sizing: border-box;
+    width: calc(100% + 2rem);
+    margin: -1rem;
+    min-height: calc(100% + 2rem);
+    padding: 1.75rem 1.5rem 2rem;
+    font-family:
+        -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui,
+        sans-serif;
+    color: #1d1d1f;
+    background: linear-gradient(180deg, #fafafa 0%, #ececec 100%);
+    border-radius: 0 0 0.45rem 0.45rem;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 1.25rem;
+}
+
+.imagePlaceholder {
+    display: flex;
+    width: 7rem;
+    height: 7rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1.375rem;
+    border: 2px dashed rgb(0 0 0 / 12%);
+    background: rgb(255 255 255 / 70%);
+    box-shadow:
+        0 1px 2px rgb(0 0 0 / 6%),
+        inset 0 1px 0 rgb(255 255 255 / 80%);
+}
+
+.imagePlaceholderLabel {
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: rgb(0 0 0 / 35%);
+}
+
+.name {
+    margin: 1rem 0 0.25rem;
+    font-size: 1.375rem;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    color: #1d1d1f;
+}
+
+.tagline {
+    margin: 0;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: rgb(0 0 0 / 45%);
+}
+
+.specs {
+    margin: 0;
+    padding: 0.75rem 0 0;
+    border-top: 1px solid rgb(0 0 0 / 8%);
+}
+
+.row {
+    display: grid;
+    grid-template-columns: minmax(7rem, 9.5rem) 1fr;
+    gap: 0.75rem 1rem;
+    align-items: center;
+    padding: 0.5rem 0;
+    font-size: 0.8125rem;
+    line-height: 1.35;
+    border-bottom: 1px solid rgb(0 0 0 / 6%);
+}
+
+.row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.label {
+    margin: 0;
+    font-weight: 500;
+    color: rgb(0 0 0 / 55%);
+}
+
+.value {
+    margin: 0;
+    color: #1d1d1f;
+}
+
+.placeholder {
+    color: rgb(0 0 0 / 38%);
+    font-style: italic;
+}
+
+.checkbox {
+    width: 0.875rem;
+    height: 0.875rem;
+    cursor: pointer;
+    accent-color: #007aff;
+}

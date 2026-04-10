@@ -1,0 +1,149 @@
+.root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    flex-direction: column;
+    will-change: transform, width, height;
+    border-radius: 0.5rem;
+    border: 1px solid rgb(255 255 255 / 15%);
+    background-color: rgb(24 24 27 / 85%);
+    box-shadow:
+        0 25px 50px -12px rgb(0 0 0 / 50%),
+        0 0 0 1px rgb(255 255 255 / 10%);
+    backdrop-filter: blur(12px);
+}
+
+.titleBar {
+    display: flex;
+    flex-shrink: 0;
+    cursor: default;
+    user-select: none;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 0.5rem 0.5rem 0 0;
+    border-bottom: 1px solid rgb(255 255 255 / 10%);
+    background-color: rgb(39 39 42 / 90%);
+    padding: 0.5rem 0.75rem;
+}
+
+.controls {
+    display: flex;
+    flex-shrink: 0;
+    gap: 0.375rem;
+}
+
+.dragHandle {
+    display: flex;
+    min-width: 0;
+    flex: 1 1 0%;
+    cursor: grab;
+    touch-action: none;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.dragHandle:active {
+    cursor: grabbing;
+}
+
+.closeBtn {
+    height: 0.75rem;
+    width: 0.75rem;
+    border-radius: 9999px;
+    border: 1px solid rgb(220 38 38 / 50%);
+    background-color: rgb(239 68 68 / 90%);
+    transition: background-color 150ms ease;
+}
+
+.closeBtn:hover {
+    background-color: rgb(248 113 113);
+}
+
+.dotAmber,
+.dotGreen {
+    height: 0.75rem;
+    width: 0.75rem;
+    border-radius: 9999px;
+}
+
+.dotAmber {
+    border: 1px solid rgb(217 119 6 / 30%);
+    background-color: rgb(245 158 11 / 50%);
+}
+
+.dotGreen {
+    border: 1px solid rgb(5 150 105 / 30%);
+    background-color: rgb(16 185 129 / 50%);
+}
+
+.title {
+    flex: 1 1 0%;
+    text-align: center;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.025em;
+    color: rgb(212 212 216);
+}
+
+.spacer {
+    width: 3.5rem;
+    flex-shrink: 0;
+}
+
+.body {
+    min-height: 0;
+    flex: 1 1 auto;
+    overflow: auto;
+    padding: 1rem;
+}
+
+/* Resize hit targets (avoid top edge so title-bar drag stays primary) */
+.resizeHandle {
+    position: absolute;
+    z-index: 3;
+    touch-action: none;
+}
+
+.resizeE {
+    top: 10px;
+    right: 0;
+    bottom: 10px;
+    width: 8px;
+    cursor: ew-resize;
+}
+
+.resizeW {
+    top: 10px;
+    bottom: 10px;
+    left: 0;
+    width: 8px;
+    cursor: ew-resize;
+}
+
+.resizeS {
+    bottom: 0;
+    left: 10px;
+    right: 10px;
+    height: 8px;
+    cursor: ns-resize;
+}
+
+.resizeSE {
+    right: 0;
+    bottom: 0;
+    width: 14px;
+    height: 14px;
+    cursor: nwse-resize;
+}
+
+.resizeSW {
+    bottom: 0;
+    left: 0;
+    width: 14px;
+    height: 14px;
+    cursor: nesw-resize;
+}

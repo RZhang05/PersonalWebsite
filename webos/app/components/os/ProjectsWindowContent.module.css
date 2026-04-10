@@ -1,0 +1,139 @@
+.root {
+  box-sizing: border-box;
+  width: calc(100% + 2rem);
+  min-height: calc(100% + 2rem);
+  margin: -1rem;
+  padding: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui,
+    sans-serif;
+  color: #1d1d1f;
+  background: #fff;
+  border-radius: 0 0 0.45rem 0.45rem;
+}
+
+.listShell {
+  display: flex;
+  min-width: min-content;
+  min-height: 100%;
+  flex-direction: column;
+  border: 1px solid rgb(0 0 0 / 10%);
+  border-radius: 0.35rem;
+  margin: 0.5rem 0.5rem 0.65rem;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 6%);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background: #fff;
+}
+
+.table thead tr {
+  border-bottom: 1px solid rgb(0 0 0 / 10%);
+  background: linear-gradient(180deg, #fafafa 0%, #ececec 100%);
+}
+
+.table th {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: left;
+  color: rgb(0 0 0 / 48%);
+}
+
+.thIcon {
+  width: 2.25rem;
+  padding-left: 0.65rem;
+  padding-right: 0.25rem;
+}
+
+.thName {
+  width: 26%;
+}
+
+.thDesc {
+  width: auto;
+}
+
+.thLink {
+  width: 5.5rem;
+  text-align: right;
+}
+
+.dataRow {
+  border-bottom: 1px solid rgb(0 0 0 / 6%);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  transition: background-color 80ms ease;
+}
+
+.dataRow:last-child {
+  border-bottom: none;
+}
+
+.dataRow:hover {
+  background: rgb(0 113 227 / 6%);
+}
+
+.dataRow:focus-within {
+  background: rgb(0 113 227 / 8%);
+}
+
+.tdIcon {
+  width: 2.25rem;
+  padding: 0.45rem 0.25rem 0.45rem 0.65rem;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.table td {
+  padding: 0.45rem 0.65rem;
+  vertical-align: middle;
+}
+
+.table td.linkCell {
+  text-align: right;
+}
+
+.fileGlyph {
+  font-size: 1rem;
+  line-height: 1;
+  user-select: none;
+}
+
+.name {
+  overflow: hidden;
+  font-weight: 500;
+  color: #1d1d1f;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.description {
+  overflow: hidden;
+  font-size: 0.8125rem;
+  color: rgb(0 0 0 / 52%);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #007aff;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.link:focus-visible {
+  outline: 2px solid rgb(0 122 255 / 45%);
+  outline-offset: 2px;
+  border-radius: 2px;
+}

@@ -1,0 +1,110 @@
+.root {
+    box-sizing: border-box;
+    display: flex;
+    width: calc(100% + 2rem);
+    min-height: calc(100% + 2rem);
+    margin: -1rem;
+    flex-direction: column;
+    font-family:
+        -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui,
+        sans-serif;
+    background: #e9e9eb;
+    border-radius: 0 0 0.45rem 0.45rem;
+}
+
+.toolbar {
+    flex-shrink: 0;
+    border-bottom: 1px solid rgb(0 0 0 / 8%);
+    background: rgb(246 246 248 / 95%);
+    padding: 0.5rem 0.75rem;
+    text-align: center;
+}
+
+.toolbarTitle {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #1c1c1e;
+}
+
+.chat {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: auto;
+    padding: 0.5rem 0.75rem 1rem;
+    -webkit-overflow-scrolling: touch;
+}
+
+.row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 0.35rem;
+}
+
+.rowIncoming {
+    justify-content: flex-start;
+    margin-top: 0.5rem;
+}
+
+.row:last-child {
+    margin-bottom: 0;
+}
+
+.bubble {
+    max-width: 85%;
+    border-radius: 1.125rem;
+    padding: 0.5rem 0.75rem 0.6rem;
+    background: #007aff;
+    box-shadow: 0 1px 0 rgb(0 0 0 / 8%);
+}
+
+.bubbleTitle {
+    margin-bottom: 0.25rem;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: rgb(255 255 255 / 85%);
+}
+
+.outgoingText {
+    display: block;
+    word-break: break-word;
+    font-size: 0.875rem;
+    line-height: 1.35;
+    color: #fff;
+}
+
+.bubbleLink {
+    display: block;
+    word-break: break-word;
+    font-size: 0.875rem;
+    line-height: 1.35;
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.bubbleLink:hover {
+    color: rgb(255 255 255 / 95%);
+}
+
+.bubbleLink:focus-visible {
+    outline: 2px solid rgb(255 255 255 / 80%);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+.bubbleIncoming {
+    max-width: 85%;
+    border-radius: 1.125rem;
+    padding: 0.45rem 0.65rem 0.5rem;
+    background: #a9a9a9;
+    box-shadow: 0 1px 0 rgb(0 0 0 / 6%);
+}
+
+.incomingEmoji {
+    display: block;
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
